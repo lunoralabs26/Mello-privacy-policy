@@ -45,35 +45,6 @@
             padding: 0 20px;
         }
         
-        .language-switcher {
-            display: flex;
-            gap: 1rem;
-            margin-bottom: 2rem;
-            justify-content: center;
-        }
-        
-        .lang-btn {
-            padding: 0.75rem 1.5rem;
-            border: 2px solid #667eea;
-            background: white;
-            color: #667eea;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 1rem;
-            font-weight: 600;
-            transition: all 0.3s ease;
-        }
-        
-        .lang-btn.active {
-            background: #667eea;
-            color: white;
-        }
-        
-        .lang-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(102, 126, 234, 0.4);
-        }
-        
         main {
             background: white;
             margin: 2rem auto;
@@ -86,40 +57,10 @@
         .policy-content {
             white-space: pre-wrap;
             word-wrap: break-word;
-            font-family: 'Courier New', monospace;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             font-size: 0.95rem;
             color: #444;
-            background: #f9f9f9;
-            padding: 2rem;
-            border-radius: 8px;
-            border-left: 4px solid #667eea;
-            overflow-x: auto;
-        }
-        
-        .language-section {
-            display: none;
-        }
-        
-        .language-section.active {
-            display: block;
-        }
-        
-        .section-header {
-            text-align: center;
-            margin-bottom: 2rem;
-            padding-bottom: 1rem;
-            border-bottom: 2px solid #667eea;
-        }
-        
-        .section-header h2 {
-            color: #667eea;
-            margin-bottom: 0.5rem;
-            font-size: 1.8rem;
-        }
-        
-        .section-header p {
-            color: #666;
-            font-size: 0.95rem;
+            line-height: 1.8;
         }
         
         footer {
@@ -146,24 +87,6 @@
             text-decoration: underline;
         }
         
-        .download-btn {
-            display: inline-block;
-            margin-top: 1rem;
-            padding: 0.75rem 1.5rem;
-            background: #667eea;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-            transition: all 0.3s ease;
-            font-weight: 600;
-        }
-        
-        .download-btn:hover {
-            background: #764ba2;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
-        }
-        
         @media (max-width: 768px) {
             header h1 {
                 font-size: 1.8rem;
@@ -175,17 +98,7 @@
             }
             
             .policy-content {
-                padding: 1rem;
                 font-size: 0.85rem;
-            }
-            
-            .language-switcher {
-                flex-wrap: wrap;
-            }
-            
-            .lang-btn {
-                flex: 1;
-                min-width: 120px;
             }
         }
     </style>
@@ -194,44 +107,348 @@
     <header>
         <div class="container">
             <h1>🔒 Mello</h1>
-            <p>Privacy Policy & Terms</p>
+            <p>Privacy Policy</p>
         </div>
     </header>
     
-    <div class="container">
-        <div class="language-switcher">
-            <button class="lang-btn active" onclick="switchLanguage('eng')">🇬🇧 English</button>
-            <button class="lang-btn" onclick="switchLanguage('rus')">🇷🇺 Русский</button>
-        </div>
-    </div>
-    
     <main class="container">
-        <!-- English Section -->
-        <div id="eng" class="language-section active">
-            <div class="section-header">
-                <h2>Privacy Policy - English</h2>
-                <p>Last Updated: June 30, 2026</p>
-            </div>
-            <div id="eng-content" class="policy-content">
-                Loading English policy...
-            </div>
-            <div style="text-align: center; margin-top: 2rem;">
-                <a href="mello-privacy-policy-ENG.txt" class="download-btn" download>⬇️ Download TXT</a>
-            </div>
-        </div>
-        
-        <!-- Russian Section -->
-        <div id="rus" class="language-section">
-            <div class="section-header">
-                <h2>Политика Конфиденциальности - Русский</h2>
-                <p>Последнее обновление: 30 июня 2026 г.</p>
-            </div>
-            <div id="rus-content" class="policy-content">
-                Loading Russian policy...
-            </div>
-            <div style="text-align: center; margin-top: 2rem;">
-                <a href="mello-privacy-policy-RUS.txt" class="download-btn" download>⬇️ Скачать TXT</a>
-            </div>
+        <div class="policy-content">
+PRIVACY POLICY
+
+Application: Mello
+Developer: Lunora Labs
+Application package (Android): com.lunoralabs.mello
+Contact email: embersales25@gmail.com
+
+Effective date: June 30, 2026
+Last updated: June 30, 2026
+
+================================================================================
+
+1. GENERAL PROVISIONS
+
+1.1. This Privacy Policy (the "Policy") describes how personal data and other
+     information of users of the Mello mobile application (the "Application"),
+     developed by Lunora Labs (the "Developer", "we", "us"), is collected, used,
+     stored, disclosed, and protected.
+
+1.2. By using the Application, you confirm that you have read this Policy and agree
+     to its terms. If you do not agree with this Policy, please do not use the
+     Application.
+
+1.3. The Application is designed for personal finance management: tracking income
+     and expenses, managing accounts, budgets, reminders, and related settings.
+     Most data is processed locally on your device.
+
+================================================================================
+
+2. DATA CONTROLLER AND CONTACTS
+
+2.1. The data controller within the meaning of applicable law is Lunora Labs.
+
+2.2. For questions regarding the processing of personal data, you may contact us at:
+     embersales25@gmail.com.
+
+2.3. When contacting us, we recommend including: the Application name, version,
+     platform (Android / iOS / Web), and the nature of your request (access,
+     correction, deletion, withdrawal of consent, etc.).
+
+================================================================================
+
+3. DATA WE PROCESS
+
+3.1. Data you enter in the Application (stored locally on your device)
+
+     When using finance tracking features, the Application may store on your
+     device, including but not limited to:
+
+     — income, expense, and transfer records;
+     — account information and balances;
+     — currency, interface, and personalization settings;
+     — note templates and recurring payments;
+     — budget and limit parameters;
+     — custom reminders;
+     — other data you voluntarily enter in the Application.
+
+     This information is stored locally by default and is not automatically
+     transmitted to the Developer.
+
+3.2. Account data (upon voluntary registration)
+
+     If you sign in through a third-party authentication provider, the Application
+     may receive and process:
+
+     — email address;
+     — name and/or profile picture (if provided by the provider);
+     — a unique account identifier from the provider;
+     — information necessary to maintain your sign-in session.
+
+     Sign-in is currently supported (or may be supported) through:
+     — Google (via Firebase Authentication / Google Sign-In);
+     — Facebook (when the corresponding feature is enabled in future versions).
+
+     Registration is not required for basic use of the Application.
+
+3.3. Technical and service data
+
+     To operate certain features, the Application may process:
+
+     — network connectivity status (online/offline);
+     — device time zone (for correct reminder scheduling);
+     — technical parameters required to display notifications;
+     — cached exchange rates obtained from external sources.
+
+3.4. Data we do not intentionally collect
+
+     We do not request or require:
+
+     — bank card numbers, CVV/CVC codes, or PINs;
+     — passwords for banking or payment services;
+     — passport data, tax identification numbers, national ID numbers, or other
+       government-issued identity documents;
+     — precise geolocation data;
+     — contents of your address book, SMS messages, call logs, or device files.
+
+     The Application is not a banking or payment service and does not transfer
+     funds.
+
+================================================================================
+
+4. PURPOSES OF DATA PROCESSING
+
+4.1. We process data solely for the following purposes:
+
+     — providing personal finance management features;
+     — saving and displaying records you enter;
+     — personalizing the interface and Application settings;
+     — authentication and (where available) data sync/backup;
+     — sending local reminders at your request;
+     — fetching and caching exchange rates for calculations;
+     — ensuring stable operation and security of the Application;
+     — responding to user inquiries;
+     — complying with applicable legal requirements.
+
+4.2. We do not use your financial records for targeted advertising based on their
+     content.
+
+================================================================================
+
+5. LEGAL BASES FOR PROCESSING
+
+5.1. Data is processed on the following legal bases:
+
+     — performance of the user agreement (providing Application features);
+     — your consent (e.g., when signing in through a third-party service, enabling
+       notifications, or using optional features);
+     — legitimate interests of the Developer (security, abuse prevention, improving
+       the Application in anonymized form);
+     — compliance with legal obligations.
+
+================================================================================
+
+6. LOCAL STORAGE AND BACKUP
+
+6.1. By default, data you enter in the Application is stored locally on your
+     device in the operating system's protected storage area.
+
+6.2. Cloud backup and restore features (including via Google Play / App Store
+     services) may be offered in certain versions of the Application. When used,
+     data may be stored in the cloud storage of the respective platform provider
+     in accordance with that provider's privacy policy.
+
+6.3. You may delete local data through the delete-all-data feature in the
+     Application settings (where available) or by uninstalling the Application.
+     Uninstalling the Application may result in permanent loss of locally stored
+     data if no backup was created.
+
+================================================================================
+
+7. DISCLOSURE TO THIRD PARTIES
+
+7.1. We do not sell users' personal data.
+
+7.2. Data may be disclosed to third parties only to the extent necessary to operate
+     the Application, including:
+
+     a) Authentication providers
+        — Google LLC (Google Sign-In, Firebase Authentication);
+        — Meta Platforms, Inc. (Facebook Login — when the feature is enabled).
+
+     b) Exchange rate providers
+        — Frankfurter API (api.frankfurter.app);
+        — ExchangeRate-API (open.er-api.com).
+
+        When requesting exchange rates, technical network data (e.g., IP address)
+        and currency codes may be sent to these services. User financial records
+        are not transmitted.
+
+     c) Platform services
+        — Google Play (Android), Apple App Store (iOS) — for Application
+          distribution, in-app purchases (where available), and platform backup.
+
+     d) Advertising providers (where advertising is present in a given version)
+        — Google AdMob or other ad networks integrated in a specific version.
+          Such services may collect advertising identifiers and technical data in
+          accordance with their own policies.
+
+7.3. Data may also be disclosed:
+
+     — at your explicit request or action;
+     — to protect the rights and legitimate interests of the Developer;
+     — upon request by an authorized government authority where required by law.
+
+================================================================================
+
+8. ADVERTISING AND IN-APP PURCHASES
+
+8.1. Certain versions of the Application may contain advertising. Ad networks may
+     use cookies, device advertising identifiers, and other technologies in
+     accordance with their privacy policies.
+
+8.2. The Application may offer a paid option to remove ads (in-app purchase).
+     Payment is processed by the app store (Google Play / App Store); the
+     Developer does not receive bank card details.
+
+8.3. You may limit personalized advertising in your device settings and your
+     Google/Apple account settings.
+
+================================================================================
+
+9. NOTIFICATIONS
+
+9.1. The Application may request permission to send local notifications (e.g.,
+     payment and budget reminders).
+
+9.2. Notifications are generated on your device. You may disable them in the
+     Application settings and/or in your operating system settings.
+
+================================================================================
+
+10. DATA RETENTION
+
+10.1. Data stored locally on your device is retained until you delete it or
+      uninstall the Application.
+
+10.2. Account data held by an authentication provider is retained in accordance
+      with that provider's policies and until you revoke access or delete the
+      account.
+
+10.3. Data processed in connection with support requests is retained for as long
+      as necessary to handle the request and maintain correspondence records, but
+      no longer than required by law or to protect legitimate interests.
+
+================================================================================
+
+11. DATA SECURITY
+
+11.1. We implement reasonable organizational and technical measures to protect data
+      against unauthorized access, alteration, disclosure, or destruction.
+
+11.2. No method of transmission or storage is completely secure. You are responsible
+      for safeguarding your device, screen lock PIN/biometrics, and third-party
+      service credentials.
+
+11.3. We recommend using an up-to-date operating system and not sharing device
+      access with third parties.
+
+================================================================================
+
+12. CHILDREN
+
+12.1. The Application is not intended for persons under 13 years of age (or under
+      the age required by applicable law in your country for independent consent to
+      personal data processing).
+
+12.2. We do not knowingly collect personal data from children. If you believe a
+      child has provided us with personal data without parental consent, please
+      contact us at embersales25@gmail.com — we will take steps to delete such
+      data.
+
+================================================================================
+
+13. INTERNATIONAL DATA TRANSFERS
+
+13.1. By using the Application and connecting third-party services (Google, Meta,
+      exchange rate services, ad networks), your data may be transferred to servers
+      located outside your country of residence, including countries where data
+      protection standards may differ from those in your jurisdiction.
+
+13.2. Such transfers are made only to the extent necessary to operate those services,
+      under their terms and applicable data protection mechanisms.
+
+================================================================================
+
+14. YOUR RIGHTS
+
+14.1. Depending on applicable law, you may have the right to:
+
+      — obtain information about how your personal data is processed;
+      — request access, correction, or deletion of your data;
+      — restrict processing or object to it;
+      — withdraw consent (where processing is based on consent);
+      — lodge a complaint with a data protection authority.
+
+14.2. To exercise your rights, send a request to embersales25@gmail.com. We will
+      respond within a reasonable time, typically within 30 calendar days.
+
+14.3. Some data (local financial records) can be deleted by you directly in the
+      Application settings without contacting us.
+
+================================================================================
+
+15. THIRD-PARTY PRIVACY POLICIES
+
+For additional information, we recommend reviewing the privacy policies of the
+services we use:
+
+— Google / Firebase: https://policies.google.com/privacy
+— Meta (Facebook): https://www.facebook.com/privacy/policy/
+— Google Play: https://policies.google.com/privacy
+— Apple: https://www.apple.com/legal/privacy/
+
+Current privacy policy URLs for exchange rate and advertising providers are
+available on the respective providers' websites.
+
+================================================================================
+
+16. CHANGES TO THIS POLICY
+
+16.1. We may update this Policy. The current version is published at the URL
+      listed in the Application's Google Play listing and/or on the Developer's
+      project page.
+
+16.2. For material changes, we may notify you through the Application, the app store
+      listing, or by other available means.
+
+16.3. Continued use of the Application after changes take effect constitutes
+      acceptance of the updated Policy, unless applicable law requires otherwise.
+
+================================================================================
+
+17. GOVERNING LAW
+
+17.1. This Policy is governed by the law applicable to Lunora Labs, subject to
+      mandatory provisions of the law of your country of residence that provide you
+      with a higher level of protection.
+
+================================================================================
+
+18. FINAL PROVISIONS
+
+18.1. This Policy is written in English. In case of any discrepancy between
+      translations, the English version shall prevail unless otherwise required by
+      law.
+
+18.2. If any provision of this Policy is found invalid, the remaining provisions
+      remain in effect.
+
+================================================================================
+
+Privacy contact:
+embersales25@gmail.com
+
+Lunora Labs
+Mello Application
         </div>
     </main>
     
@@ -252,48 +469,5 @@
             </p>
         </div>
     </footer>
-    
-    <script>
-        // Load policies from text files
-        function loadPolicy(language) {
-            const fileName = language === 'eng' ? 'mello-privacy-policy-ENG.txt' : 'mello-privacy-policy-RUS.txt';
-            const elementId = language === 'eng' ? 'eng-content' : 'rus-content';
-            
-            fetch(fileName)
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById(elementId).textContent = data;
-                })
-                .catch(error => {
-                    document.getElementById(elementId).textContent = 'Error loading policy file: ' + error.message;
-                });
-        }
-        
-        // Switch language function
-        function switchLanguage(language) {
-            // Hide all sections
-            document.getElementById('eng').classList.remove('active');
-            document.getElementById('rus').classList.remove('active');
-            
-            // Show selected section
-            document.getElementById(language).classList.add('active');
-            
-            // Update button states
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.remove('active');
-            });
-            event.target.classList.add('active');
-            
-            // Load policy if not already loaded
-            if (document.getElementById(language + '-content').textContent === 'Loading ' + (language === 'eng' ? 'English' : 'Russian') + ' policy...') {
-                loadPolicy(language);
-            }
-        }
-        
-        // Load English policy on page load
-        window.addEventListener('DOMContentLoaded', function() {
-            loadPolicy('eng');
-        });
-    </script>
 </body>
 </html>
